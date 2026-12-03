@@ -31,6 +31,7 @@ End-to-end Data Science project analyzing individual medical insurance costs (`i
 ├── notebooks/insurance_analysis.ipynb
 ├── requirements.txt
 └── README.md
+```
 
 ## Quick Start
 
@@ -55,4 +56,3 @@ End-to-end Data Science project analyzing individual medical insurance costs (`i
    ```bash
    jupyter notebook
    ```
-````[cite: 1]
